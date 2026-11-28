@@ -1,5 +1,5 @@
 # ADR 인지·추적 & 우주 정거장 도킹 통합 시스템 (Isaac Sim 5.1.0 / IsaacLab)
-
+<img width="1264" height="843" alt="R2D2_flowchart" src="https://github.com/user-attachments/assets/e215b5dd-defc-4330-becd-20d53ea36b7f" />
 LEO 체이서 위성이 (1) 텀블링하는 비협조 표적(사다리 형상 잔해)을 자율 포획하고,
 (2) 우주 정거장에 자율 도킹(berthing)하는 **통합 시뮬레이션**.
 단일 진입점 `adr_integrated.py`가 ROS 2 Action 명령에 따라 **ADR 포획 모드**와
